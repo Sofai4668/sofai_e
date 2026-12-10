@@ -1,0 +1,16 @@
+{
+  "type": "sofai_e:sewing",
+  "ingredient": "minecraft:iron_chestplate",
+  "components": {
+    "minecraft:item_model": "minecraft:iron_chestplate",
+    "minecraft:equippable": {
+      "slot": "chest",
+      "asset_id": "minecraft:iron",
+      "equip_sound": "minecraft:item.armor.equip_iron"
+    },
+    "minecraft:item_name": {
+      "translate": "item.minecraft.iron_chestplate"
+    },
+    "!minecraft:lore": {}
+  }
+}

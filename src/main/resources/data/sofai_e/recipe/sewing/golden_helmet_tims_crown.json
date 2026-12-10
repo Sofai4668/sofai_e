@@ -1,0 +1,22 @@
+{
+  "type": "sofai_e:sewing",
+  "ingredient": "minecraft:golden_helmet",
+  "components": {
+    "minecraft:item_model": "sofai_e:golden_crown",
+    "minecraft:equippable": {
+      "slot": "head",
+      "asset_id": "sofai_e:tim",
+      "equip_sound": "minecraft:item.armor.equip_gold"
+    },
+    "minecraft:item_name": {
+      "text": "Golden Crown"
+    },
+    "minecraft:lore": [
+      {
+        "text": "To my king and his kind heart",
+        "color": "gold",
+        "italic": false
+      }
+    ]
+  }
+}

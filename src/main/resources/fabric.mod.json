@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "sofai_e",
+	"version": "${version}",
+	"name": "Sofai's Equipment",
+	"description": "",
+	"authors": [
+		"_Sofai"
+	],
+	"contact": {
+		"homepage": "https://x.com/Sofai_Niko",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/sofai_e/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net._sofai.e.SofaiSEquipment"
+		],
+		"fabric-datagen": [
+			"net._sofai.e.SofaiSEquipmentDataGenerator"
+		],
+		"client": [
+			"net._sofai.e.SofaiSEquipmentClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

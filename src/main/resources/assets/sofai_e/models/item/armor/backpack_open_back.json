@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sofai_e:item/bundle/backpack_open_back"
+  }
+}

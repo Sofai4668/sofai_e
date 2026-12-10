@@ -1,0 +1,12 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "sofai_e:devil_horns",
+        "dyeable": {
+          "color_when_undyed": 14614528
+        }
+      }
+    ]
+  }
+}

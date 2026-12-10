@@ -1,0 +1,15 @@
+{
+  "type": "sofai_e:sewing",
+  "ingredient": "minecraft:leather_helmet",
+  "components": {
+    "minecraft:item_model": "sofai_e:armor_devil_horns",
+    "minecraft:equippable": {
+      "slot": "head",
+      "asset_id": "sofai_e:devil_horns",
+      "equip_sound": "minecraft:item.armor.equip_leather"
+    },
+    "minecraft:item_name": {
+      "text": "Devil horns"
+    }
+  }
+}

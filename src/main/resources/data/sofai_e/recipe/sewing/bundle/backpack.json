@@ -1,0 +1,22 @@
+{
+  "type": "sofai_e:sewing",
+  "ingredient": "minecraft:bundle",
+  "components": {
+    "minecraft:item_model": "sofai_e:armor_backpack",
+    "minecraft:equippable": {
+      "slot": "chest",
+      "asset_id": "sofai_e:bundle",
+      "equip_sound": "minecraft:item.armor.equip_leather"
+    },
+    "minecraft:item_name": {
+      "translate": "armor.sofai_e.name.backpack"
+    },
+    "minecraft:lore": [
+      {
+        "translate": "armor.sofai_e.lore.backpack",
+        "color": "yellow",
+        "italic": false
+      }
+    ]
+  }
+}

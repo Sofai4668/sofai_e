@@ -1,0 +1,22 @@
+{
+  "type": "sofai_e:sewing",
+  "ingredient": "minecraft:leather_leggings",
+  "components": {
+    "minecraft:item_model": "sofai_e:armor_body_slim",
+    "minecraft:equippable": {
+      "slot": "legs",
+      "asset_id": "sofai_e:body_slim",
+      "equip_sound": "minecraft:item.armor.equip_leather"
+    },
+    "minecraft:item_name": {
+      "translate": "armor.sofai_e.name.body_slim"
+    },
+    "minecraft:lore": [
+      {
+        "translate": "armor.sofai_e.lore.body_slim",
+        "color": "yellow",
+        "italic": false
+      }
+    ]
+  }
+}
